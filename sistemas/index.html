@@ -545,12 +545,12 @@
     <div class="detail-panel">
       <div class="panel-nav">
         <button type="button" class="panel-nav-btn" id="panelPrevBtn" aria-label="Necesidad anterior">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="https://www.w3.org/2000/svg">
             <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
         <button type="button" class="panel-nav-btn" id="panelNextBtn" aria-label="Siguiente necesidad">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="https://www.w3.org/2000/svg">
             <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
@@ -721,7 +721,7 @@
       const chip = document.createElement('button');
       chip.type = 'button';
       chip.className = 'need-chip' + (i === activeIndex ? ' active' : '');
-      chip.innerHTML = `<span class="n-icon">${need.icon}</span><span>${need.chip}</span><span class="n-check"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13L9.5 17.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+      chip.innerHTML = `<span class="n-icon">${need.icon}</span><span>${need.chip}</span><span class="n-check"><svg viewBox="0 0 24 24" fill="none" xmlns="https://www.w3.org/2000/svg"><path d="M5 13L9.5 17.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
       chip.addEventListener('click', () => selectNeed(i));
       needsGrid.appendChild(chip);
     });
